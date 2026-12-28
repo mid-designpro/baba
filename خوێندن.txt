@@ -1,0 +1,3 @@
+1) ئەڤ فولدەرە ب تەمامی (Extract / Unzip) بکە.
+2) فایلا index.html ب دوو کلیکان ڤەکە (ل Chrome یان Safari).
+3) فولدەرێ media دڤێت ل تەنیشت index.html بمینیت.
